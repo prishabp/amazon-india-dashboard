@@ -1,0 +1,4 @@
+Project overview: Amazon India Sales & Profit Dashboard for Sapphire IQ (built for Ravi/Manoj).   
+Data & EDA: Level 0/1 checks in notebooks/01_eda_and_cleaning.ipynb (10,000 rows, 0 nulls, 0 duplicates, Discount_Pct verified as decimal 0.00–0.25, exported to data/processed/amazon_india_cleaned.xlsx).   
+Dashboard highlights: Title, KPIs, Category visuals, Order_Status slicer, formatting, and interpretations (dashboard/Amazon_India_Dashboard.xlsx + dashboard/screenshots/).   
+Key interpretations: Electronics & Mobiles leads revenue, overall profit margin is ~21.3%, and Cancelled/Returned orders should be tracked separately from realized sales.   
