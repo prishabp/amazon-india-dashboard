@@ -1,4 +1,29 @@
-Project overview: Amazon India Sales & Profit Dashboard for Sapphire IQ (built for Ravi/Manoj).   
-Data & EDA: Level 0/1 checks in notebooks/01_eda_and_cleaning.ipynb (10,000 rows, 0 nulls, 0 duplicates, Discount_Pct verified as decimal 0.00–0.25, exported to data/processed/amazon_india_cleaned.xlsx).   
-Dashboard highlights: Title, KPIs, Category visuals, Order_Status slicer, formatting, and interpretations (dashboard/Amazon_India_Dashboard.xlsx + dashboard/screenshots/).   
-Key interpretations: Electronics & Mobiles leads revenue, overall profit margin is ~21.3%, and Cancelled/Returned orders should be tracked separately from realized sales.   
+# amazon india dashboard
+
+excel + python eda project (sapphire iq)
+
+## data
+- raw: `data/raw/Amazon Sales Data India.xlsx` (10k rows, 0 nulls, 0 dupes)
+- clean: `data/processed/amazon_india_cleaned.xlsx`
+- eda: `notebooks/01_eda_and_cleaning.ipynb`
+
+## dashboard
+file: `dashboard/Amazon_India_Dashboard.xlsx`
+
+- kpis: sales, profit, orders, units, aov, margin %
+- monthly sales & profit trend
+- category sales, profit & units
+- top 10 products (sales)
+- order status counts + return/cancel %
+- category returns & cancels
+- payment & fulfillment (sales, profit)
+- statewise sales, profit & orders
+- slicers: category, order status
+
+## screenshots
+`dashboard/screenshots/` (overview, filtered views)
+
+## quick notes
+- electronics & mobiles carries most sales/profit
+- ~21.3% overall margin
+- watch returns & cancels separately from delivered sales
